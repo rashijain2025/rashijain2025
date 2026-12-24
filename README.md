@@ -27,7 +27,14 @@
 &#x20; \<img src="[https://skillicons.dev/icons?i=java,js,html,css,react,nodejs,express,mongodb,redis,docker,git,github,vscode](https://skillicons.dev/icons?i=java,js,html,css,react,nodejs,express,mongodb,redis,docker,git,github,vscode)" />
 \</p>
 
-**Additional Technologies:** EJS, JWT, Passport.js, Socket.io, Cloudinary, Postman.
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/EJS-Template_Engine-B4CA65?style=flat-square](https://img.shields.io/badge/EJS-Template_Engine-B4CA65?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/JWT-Authentication-black?style=flat-square](https://img.shields.io/badge/JWT-Authentication-black?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Passport.js-Authentication-34E27A?style=flat-square](https://img.shields.io/badge/Passport.js-Authentication-34E27A?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Socket.io-Real_Time-black?style=flat-square](https://img.shields.io/badge/Socket.io-Real_Time-black?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Cloudinary-Media_Storage-3448C5?style=flat-square](https://img.shields.io/badge/Cloudinary-Media_Storage-3448C5?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Postman-API_Testing-FF6C37?style=flat-square](https://img.shields.io/badge/Postman-API_Testing-FF6C37?style=flat-square)" />
+\</p>
 
 ---
 
@@ -85,13 +92,23 @@ A full-stack travel platform that allows users to create, explore and manage tra
 
 **Tech Stack:** Node.js, Express.js, MongoDB, EJS, Passport.js, Cloudinary.
 
-\<p align="center">   \<a href="[https://wanderlust-5g8z.onrender.com](https://wanderlust-5g8z.onrender.com)">     \<img src="[https://img.shields.io/badge/Live_Demo-Visit_Project-success?style=for-the-badge&logo=render](https://img.shields.io/badge/Live_Demo-Visit_Project-success?style=for-the-badge\&logo=render)" />   \</a>   \<a href="[https://github.com/rashijain2025/Wanderlust](https://github.com/rashijain2025/Wanderlust)">     \<img src="[https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://wanderlust-5g8z.onrender.com](https://wanderlust-5g8z.onrender.com)">
+&#x20;   \<img src="[https://img.shields.io/badge/Live_Demo-Visit_Project-success?style=for-the-badge&logo=render](https://img.shields.io/badge/Live_Demo-Visit_Project-success?style=for-the-badge\&logo=render)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/rashijain2025/Wanderlust](https://github.com/rashijain2025/Wanderlust)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+\</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=rashijain2025&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=rashijain2025\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rashijain2025&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=rashijain2025\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=rashijain2025&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=rashijain2025\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rashijain2025&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=rashijain2025\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
@@ -106,16 +123,6 @@ A full-stack travel platform that allows users to create, explore and manage tra
 
 ## 🤝 Let's Connect
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/rashi-jain-520199326/](https://www.linkedin.com/in/rashi-jain-520199326/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:jrashi813\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/rashi-jain-520199326/](https://www.linkedin.com/in/rashi-jain-520199326/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:jrashi813\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
 
-\<p align="center">
-&#x20; Thanks for visiting my profile!\<br/>
-&#x20; \<b>Let's learn, build and grow together.\</b>
-\</p>
+\<p align="center">   Thanks for visiting my profile!\<br/>   \<b>Let's learn, build and grow together. 💜\</b> \</p>
