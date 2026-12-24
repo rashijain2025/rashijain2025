@@ -14,10 +14,10 @@
 
 - 🎓 Information Technology Undergraduate at MITS Gwalior.
 - 💻 Aspiring Software Engineer | MERN Stack Developer.
-- 🌱 Interested in building scalable and real-world applications.
-- 🧠 Practicing Data Structures & Algorithms and problem-solving.
+- 🌱 Passionate about building scalable, real-world web applications.
+- 🧠 Strengthening my problem-solving and Data Structures & Algorithms skills.
 - 👩‍💻 Technical Member at Google Developer Groups on Campus.
-- 🎯 Always learning, building and exploring new technologies.
+- 🎯 Always learning, building and growing as a Software Engineer.
 
 ---
 
@@ -28,10 +28,10 @@
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/EJS-8A2BE2?style=for-the-badge&logo=ejs&logoColor=white](https://img.shields.io/badge/EJS-8A2BE2?style=for-the-badge\&logo=ejs\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&logoColor=white](https://img.shields.io/badge/Socket.io-black?style=for-the-badge\&logo=socket.io\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge\&logo=redis\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge\&logo=cloudinary\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/EJS-8A2BE2?style=for-the-badge](https://img.shields.io/badge/EJS-8A2BE2?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge\&logo=socket.io)" />
+&#x20; \<img src="[https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge\&logo=redis)" />
+&#x20; \<img src="[https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge\&logo=cloudinary)" />
 \</p>
 
 ---
@@ -45,7 +45,7 @@
 \<h3 align="center">🚀 EMSN – Event Management System\</h3>
 
 \<p align="center">
-A full-stack event management platform built for MITS Gwalior.
+&#x20; A full-stack event management platform built for MITS Gwalior.
 \</p>
 
 **Key Features**
@@ -75,7 +75,7 @@ A full-stack event management platform built for MITS Gwalior.
 \<h3 align="center">✈️ Wanderlust – Travel Website\</h3>
 
 \<p align="center">
-A full-stack travel platform to explore, create and manage travel destination listings.
+&#x20; A full-stack travel platform to explore, create and manage travel destination listings.
 \</p>
 
 **Key Features**
@@ -90,9 +90,18 @@ A full-stack travel platform to explore, create and manage travel destination li
 
 **Tech Stack:** Node.js, Express.js, MongoDB, EJS, Cloudinary.
 
-\<p align="center">   \<a href="[https://wanderlust-5g8z.onrender.com](https://wanderlust-5g8z.onrender.com)">     \<img src="[https://img.shields.io/badge/Live_Demo-Visit-blue?style=for-the-badge](https://img.shields.io/badge/Live_Demo-Visit-blue?style=for-the-badge)" />   \</a>   \<a href="[https://github.com/rashijain2025/Wanderlust](https://github.com/rashijain2025/Wanderlust)">     \<img src="[https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge\&logo=github)" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://wanderlust-5g8z.onrender.com](https://wanderlust-5g8z.onrender.com)">
+&#x20;   \<img src="[https://img.shields.io/badge/Live_Demo-Visit-blue?style=for-the-badge](https://img.shields.io/badge/Live_Demo-Visit-blue?style=for-the-badge)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/rashijain2025/Wanderlust](https://github.com/rashijain2025/Wanderlust)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+\</p>
 
-\</td> \</tr> \</table>
+\</td>
+\</tr>
+\</table>
 
 ---
 
@@ -111,15 +120,7 @@ A full-stack travel platform to explore, create and manage travel destination li
 
 ## 📈 Contribution Graph
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/rashijain2025](https://github.com/rashijain2025)">
-&#x20;   \<img
-&#x20;     src="[https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rashijain2025&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rashijain2025\&theme=tokyo-night\&hide_border=true\&area=true)"
-&#x20;     alt="Rashi Jain's GitHub Activity Graph"
-&#x20;     width="100%"
-&#x20;   />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/rashijain2025](https://github.com/rashijain2025)">     \<img       src="[https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rashijain2025&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rashijain2025\&theme=tokyo-night\&hide_border=true\&area=true)"       alt="Rashi Jain's GitHub Contribution Graph"       width="100%"     />   \</a> \</p>
 
 ---
 
@@ -130,7 +131,7 @@ A full-stack travel platform to explore, create and manage travel destination li
 &#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
 &#x20; \</a>
 &#x20; \<a href="mailto\:jrashi813\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />
 &#x20; \</a>
 \</p>
 
