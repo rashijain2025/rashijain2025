@@ -27,7 +27,11 @@
 
 ### 🚀 EMSN – Event Management System
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/MERN-Stack-61DAFB?style=for-the-badge](https://img.shields.io/badge/MERN-Stack-61DAFB?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/JWT-Authentication-black?style=for-the-badge](https://img.shields.io/badge/JWT-Authentication-black?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Socket.io-Real_Time-white?style=for-the-badge](https://img.shields.io/badge/Socket.io-Real_Time-white?style=for-the-badge)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/MERN-Stack-61DAFB?style=for-the-badge](https://img.shields.io/badge/MERN-Stack-61DAFB?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/JWT-Authentication-black?style=for-the-badge](https://img.shields.io/badge/JWT-Authentication-black?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Socket.io-Real_Time-white?style=for-the-badge](https://img.shields.io/badge/Socket.io-Real_Time-white?style=for-the-badge)" />
+\</p>
 
 A full-stack event management platform built for MITS Gwalior to automate club activities, event approvals and venue booking.
 
@@ -48,7 +52,10 @@ A full-stack event management platform built for MITS Gwalior to automate club a
 
 ### 🌍 Wanderlust – Full Stack Travel Website
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Full_Stack-Development-orange?style=for-the-badge](https://img.shields.io/badge/Full_Stack-Development-orange?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Database-MongoDB-green?style=for-the-badge](https://img.shields.io/badge/Database-MongoDB-green?style=for-the-badge)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Full_Stack-Development-orange?style=for-the-badge](https://img.shields.io/badge/Full_Stack-Development-orange?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Database-MongoDB-green?style=for-the-badge](https://img.shields.io/badge/Database-MongoDB-green?style=for-the-badge)" />
+\</p>
 
 A full-stack travel platform that allows users to create, explore and manage travel destination listings.
 
@@ -67,26 +74,6 @@ A full-stack travel platform that allows users to create, explore and manage tra
 
 ---
 
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=rashijain2025&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=rashijain2025\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rashijain2025&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=rashijain2025\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
-
-### 🔥 Contribution Streak
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=rashijain2025&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=rashijain2025\&theme=tokyonight\&hide_border=true)" /> \</p>
-
----
-
-## 📈 Contribution Activity
-
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=rashijain2025&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=rashijain2025\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" /> \</p>
-
-### 🗓️ Contribution Graph
-
-\<p align="center">   \<img src="[https://ghchart.rshah.org/0e75b6/rashijain2025](https://ghchart.rshah.org/0e75b6/rashijain2025)" width="100%" alt="Rashi's GitHub Contribution Graph" /> \</p>
-
----
-
 ## 🏆 Achievements & Leadership
 
 - 🥇 5th Position – College-Level Frontend Development Competition.
@@ -98,6 +85,16 @@ A full-stack travel platform that allows users to create, explore and manage tra
 
 ## 🤝 Let's Connect
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/rashi-jain-520199326/](https://www.linkedin.com/in/rashi-jain-520199326/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto:jrashi813@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/rashi-jain-520199326/](https://www.linkedin.com/in/rashi-jain-520199326/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:jrashi813\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-\<p align="center">    Thanks for visiting my profile!   \<br/>   \<b>Let's learn, build and grow together.\</b> \</p>
+\<p align="center">
+&#x20; Thanks for visiting my profile!\<br/>
+&#x20; \<b>Let's learn, build and grow together.\</b>
+\</p>
