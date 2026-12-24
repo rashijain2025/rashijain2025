@@ -1,75 +1,132 @@
 # Hi, I'm Rashi Jain 👋
 
-### Aspiring Software Engineer | MERN Stack Developer
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;MERN+Stack+Developer;Full+Stack+Web+Developer;Building+Real+World+Projects" />
+</p>
 
-I'm an Information Technology undergraduate passionate about software development, full-stack web applications, and problem-solving.
-
-- 💻 Interested in building practical and scalable web applications.
-- 🌱 Continuously learning Data Structures & Algorithms and software development.
-- ⚡ Working with Java, JavaScript and the MERN stack.
-- 🎯 Focused on improving my problem-solving and development skills.
-- 🤝 Open to learning opportunities and collaborative projects.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rashijain2025&label=Profile%20Views&color=blueviolet&style=flat" />
+</p>
 
 ---
 
-## 🛠️ Technical Skills
+## 🚀 About Me
 
-**Programming Languages**
-- Java
-- JavaScript
-
-**Frontend Development**
-- HTML5
-- CSS3
-- React.js
-
-**Backend Development**
-- Node.js
-- Express.js
-- REST APIs
-- JWT Authentication
-- Role-Based Access Control (RBAC)
-- Socket.io
-
-**Database**
-- MongoDB
-
-**Core Concepts**
-- Data Structures & Algorithms
-- Object-Oriented Programming
+- 🎓 Information Technology Undergraduate at MITS Gwalior.
+- 💻 Aspiring Software Engineer | MERN Stack Developer.
+- 🌱 Interested in building scalable and real-world applications.
+- 🧠 Practicing Data Structures & Algorithms and problem-solving.
+- 👩‍💻 Technical Member at Google Developer Groups on Campus.
+- 🎯 Always learning, building and exploring new technologies.
 
 ---
 
-##  Featured Projects
+## 🛠️ Tech Stack
 
-### 1. Event Management System (EMS)
-
-A web development project focused on event management.
-
-- **GitHub Repository:** [View Source Code](https://github.com/rashijain2025/EMSN)
-- **Live Demo:** [Visit EMS](https://emsn.onrender.com)
-
-### 2. Wanderlust – Travel Website
-
-A travel-focused web application project.
-
-- **GitHub Repository:** [View Source Code](https://github.com/rashijain2025/Wanderlust)
-- **Live Demo:** [Explore Wanderlust](https://wanderlust-5g8z.onrender.com)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,react,nodejs,express,mongodb,html,css,ejs,git,github,docker,vscode" />
+</p>
 
 ---
 
-## 🌐 Connect With Me
+## 💻 Featured Projects
 
-- **GitHub:** [rashijain2025](https://github.com/rashijain2025)
-- **LinkedIn:** [Rashi Jain](https://www.linkedin.com/in/rashi-jain-520199326/)
-- **Email:** [jrashi813@gmail.com](mailto:jrashi813@gmail.com)
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚀 EMSN – Event Management System
+
+A full-stack event management platform built for MITS Gwalior.
+
+**Key Features**
+- 8-level Role-Based Access Control.
+- JWT Authentication.
+- Venue clash detection.
+- QR-based event passes.
+- Real-time notifications using Socket.io.
+- Redis caching.
+
+**Tech Stack:** React, Node.js, Express.js, MongoDB, Redis, Docker.
+
+<p align="center">
+<a href="https://emsn.onrender.com">
+<img src="https://img.shields.io/badge/Live_Demo-Visit-blue?style=for-the-badge" />
+</a>
+<a href="https://github.com/rashijain2025/EMSN">
+<img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github" />
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+### ✈️ Wanderlust – Travel Website
+
+A full-stack travel platform to explore, create and manage travel destination listings.
+
+**Key Features**
+- Create and manage travel listings.
+- Secure authentication using Passport.js.
+- Image uploads using Cloudinary.
+- RESTful APIs.
+- CRUD functionality.
+- Review management.
+- Responsive user interface.
+
+**Tech Stack:** Node.js, Express.js, MongoDB, EJS, Cloudinary.
+
+<p align="center">
+<a href="https://wanderlust-5g8z.onrender.com">
+<img src="https://img.shields.io/badge/Live_Demo-Visit-blue?style=for-the-badge" />
+</a>
+<a href="https://github.com/rashijain2025/Wanderlust">
+<img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github" />
+</a>
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 💡 My Goal
+## 📊 GitHub Statistics
 
-To grow as a Software Development Engineer by building meaningful projects, strengthening my technical fundamentals, and continuously learning new technologies.
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=rashijain2025&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rashijain2025&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=rashijain2025&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-⭐ Thanks for visiting my profile! Let's connect and build something amazing.
+## 📈 Contribution Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rashijain2025&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+## 🤝 Let's Connect!
+
+<p align="center">
+<a href="https://www.linkedin.com/in/rashi-jain-520199326/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:jrashi813@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+</p>
+
+---
+
+<p align="center">
+⭐ Thanks for visiting my profile!
+<br/>
+Let's connect, collaborate and build something amazing!
+</p>
